@@ -36,7 +36,7 @@ Computer Science student • IT Trainee • Cybersecurity & Machine Learning Ent
 
 ##  Featured Projects
 
-###  HackTheBasicsGR
+- ###  HackTheBasicsGR
 
 A beginner-friendly cybersecurity learning platform in Greek.
 
@@ -44,15 +44,13 @@ The project includes:
 
 Linux & Networking fundamentals, Python for Cybersecurity, Hands-on challenges, Interactive CLI (`htb`), Automated testing, CTF-style exercises
 
----
 
-### Approximate k-NN with Vamana Indexing
+- ### Approximate k-NN with Vamana Indexing
 
 High-performance Approximate Nearest Neighbor Search implementation in **C++** featuring modular architecture, unit testing and GitHub Actions CI.
 
----
 
-###  Dynamic Password Encryption Pipeline
+- ###  Dynamic Password Encryption Pipeline
 
 A modular password encryption system built in **C++** with SQLite integration and configurable encryption stages.
 
