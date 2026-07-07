@@ -6,14 +6,14 @@ Currently working on privacy-preserving ML, Federated Learning, and efficient al
 </p>
 
 
-<h2>🧠 Current Focus</h2>
+<h2> Current Focus</h2>
 <ul>
   <li>Federated Learning & privacy-preserving ML</li>
   <li>Statistical analysis on structured datasets</li>
   <li>Efficient search algorithms (Approximate k-NN)</li>
 </ul>
 
-<h2>🛠 Featured Projects</h2>
+<h2> Featured Projects</h2>
 <ul>
   <li>
     <b>Approximate k-NN with Vamana Indexing (C++)</b><br/>
@@ -25,14 +25,9 @@ Currently working on privacy-preserving ML, Federated Learning, and efficient al
   </li>
 </ul>
 
-<h2>📚 Currently Learning</h2>
+<h2 Currently Learning</h2>
 <ul>
   <li>PyTorch & ML fundamentals</li>
   <li>Federated Learning frameworks</li>
   <li>Advanced C++ patterns</li>
-</ul>
-
-<h2>📫 Contact</h2>
-<ul>
-  <li>LinkedIn: <a href="https://www.linkedin.com/in/andreas-frantzis/">linkedin.com/in/andreas-frantzis/</a></li>
 </ul>
