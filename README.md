@@ -25,7 +25,7 @@ Currently working on privacy-preserving ML, Federated Learning, and efficient al
   </li>
 </ul>
 
-<h2 Currently Learning</h2>
+<h2> Currently Learning</h2>
 <ul>
   <li>PyTorch & ML fundamentals</li>
   <li>Federated Learning frameworks</li>
