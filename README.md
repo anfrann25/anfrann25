@@ -23,6 +23,10 @@ Currently working on privacy-preserving ML, Federated Learning, and efficient al
     <b>Dynamic Password Encryption Pipeline (C++)</b><br/>
     Multi-algorithm encryption chain with SQLite storage and extensible design.
   </li>
+  <li>
+    <b>HackTheBasicsGR</b><br/>
+    Entry level, Cybersec Guide made in GR (xd).
+  </li>
 </ul>
 
 <h2> Currently Learning</h2>
