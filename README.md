@@ -1,37 +1,71 @@
-<h1>Hi, I'm anfrann25 👋</h1>
+<h1 align="center">Hi, I'm anfrann25 👋</h1>
 
-<p>
-Computer Science student with strong interest in technology-driven systems and data-oriented environments.  
-Currently working on privacy-preserving ML, Federated Learning, and efficient algorithms for large-scale data.
+<p align="center">
+Computer Science student • IT Trainee • Cybersecurity & Machine Learning Enthusiast
 </p>
 
+---
 
-<h2> Current Focus</h2>
-<ul>
-  <li>Federated Learning & privacy-preserving ML</li>
-  <li>Statistical analysis on structured datasets</li>
-  <li>Efficient search algorithms (Approximate k-NN)</li>
-</ul>
+##  About Me
 
-<h2> Featured Projects</h2>
-<ul>
-  <li>
-    <b>Approximate k-NN with Vamana Indexing (C++)</b><br/>
-    High-performance search on large datasets, modular architecture, unit tests & CI with GitHub Actions.
-  </li>
-  <li>
-    <b>Dynamic Password Encryption Pipeline (C++)</b><br/>
-    Multi-algorithm encryption chain with SQLite storage and extensible design.
-  </li>
-  <li>
-    <b>HackTheBasicsGR</b><br/>
-    Entry level, Cybersec Guide made in GR (xd).
-  </li>
-</ul>
+-  Computer Science student
+-  Working as an IT Trainee
 
-<h2> Currently Learning</h2>
-<ul>
-  <li>PyTorch & ML fundamentals</li>
-  <li>Federated Learning frameworks</li>
-  <li>Advanced C++ patterns</li>
-</ul>
+---
+
+##  Current Focus
+
+-  Cybersecurity 
+-  Federated Learning & Privacy-Preserving AI
+-  Web Development
+-  Linux & Automation
+
+---
+
+##  Featured Projects
+
+###  HackTheBasicsGR
+
+A beginner-friendly cybersecurity learning platform in Greek.
+
+The project includes:
+
+- Linux & Networking fundamentals
+- Python for Cybersecurity
+- Web Security
+- Hands-on challenges
+- Interactive CLI (`htb`)
+- Automated testing
+- CTF-style exercises
+
+---
+
+### Approximate k-NN with Vamana Indexing
+
+High-performance Approximate Nearest Neighbor Search implementation in **C++** featuring modular architecture, unit testing and GitHub Actions CI.
+
+---
+
+###  Dynamic Password Encryption Pipeline
+
+A modular password encryption system built in **C++** with SQLite integration and configurable encryption stages.
+
+---
+
+
+##  GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anfrann25&show_icons=true&theme=github_dark"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anfrann25&layout=compact&theme=github_dark"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=anfrann25&theme=github-dark"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anfrann25&color=blue&style=flat-square" />
+</p>
+
+---
