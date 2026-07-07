@@ -30,13 +30,7 @@ A beginner-friendly cybersecurity learning platform in Greek.
 
 The project includes:
 
-- Linux & Networking fundamentals
-- Python for Cybersecurity
-- Web Security
-- Hands-on challenges
-- Interactive CLI (`htb`)
-- Automated testing
-- CTF-style exercises
+Linux & Networking fundamentals, Python for Cybersecurity, Hands-on challenges, Interactive CLI (`htb`), Automated testing, CTF-style exercises
 
 ---
 
