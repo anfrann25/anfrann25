@@ -15,11 +15,7 @@ Computer Science student • IT Trainee • Cybersecurity & Machine Learning Ent
 
 ##  GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=anfrann25&theme=github-dark" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=anfrann25&theme=github-dark"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=anfrann25&theme=dark" alt="GitHub Streak" />
 </p>
 
 <p align="center">
