@@ -33,7 +33,7 @@ Computer Science student • IT Trainee • Cybersecurity & Machine Learning Ent
 
 ---
 <h2> Featured Projects</h2> 
-<ul> <li> <b>Approximate k-NN with Vamana Indexing (C++)</b><br/> High-performance search on large datasets, modular architecture, unit tests & CI with GitHub Actions. </li> <li> <b>Dynamic Password Encryption Pipeline (C++)</b><br/> Multi-algorithm encryption chain with SQLite storage and extensible design. </li> <li> <b>HackTheBasicsGR</b><br/> Entry level, Cybersec Guide made in GR (xd). </li> </ul>
+<ul> <li> <b>Approximate k-NN with Vamana Indexing (C++)</b><br/> High-performance search on large datasets, modular architecture, unit tests & CI with GitHub Actions. </li> <li> <b>Dynamic Password Encryption Pipeline (Python)</b><br/> Multi-algorithm encryption chain with SQLite storage and extensible design. </li> <li> <b>HackTheBasicsGR</b><br/> Entry level, Cybersec Guide made in GR (xd). </li> </ul>
 
 
 
