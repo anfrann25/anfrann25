@@ -9,7 +9,7 @@ Computer Science student • IT Trainee • Cybersecurity & Machine Learning Ent
 ##  About Me
 
 -  Computer Science student
--  Working as an IT Trainee
+-  Working as an IT Trainee | Junior System Administrator
 
 ---
 
