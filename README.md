@@ -9,7 +9,8 @@ Computer Science student • System Administration • Cybersecurity & Machine L
 ##  About Me
 
 -  Computer Science at DIT-UOA
--  Working as Junior System Administrator
+-  Junior System Administrator at DTS CLOUD SECURITY
+
 
 ---
 
