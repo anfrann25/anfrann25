@@ -8,8 +8,8 @@ Computer Science student • System Administration • Cybersecurity & Machine L
 
 ##  About Me
 
--  Computer Science at DIT-UOA
--  Junior System Administrator at DTS CLOUD SECURITY
+-  Computer Science @ [dit](https://di.uoa.gr/en)
+-  Junior System Administrator @ [DTS](https://www.dts.de/en/)
 
 
 ---
