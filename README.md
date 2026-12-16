@@ -1,15 +1,15 @@
 <h1 align="center">Hi, I'm anfrann25 👋</h1>
 
 <p align="center">
-Computer Science student • IT Trainee • Cybersecurity & Machine Learning Enthusiast
+Computer Science student • System Administration • Cybersecurity & Machine Learning Enthusiast
 </p>
 
 ---
 
 ##  About Me
 
--  Computer Science student
--  Working as an IT Trainee | Junior System Administrator
+-  Computer Science at DIT-UOA
+-  Working as Junior System Administrator
 
 ---
 
@@ -26,9 +26,9 @@ Computer Science student • IT Trainee • Cybersecurity & Machine Learning Ent
 
 ##  Current Focus
 
--  Cybersecurity 
--  Federated Learning & Privacy-Preserving AI
--  Web Development
+-  Cybersecurity & Privacy-Preserving AI
+-  DevOps 
+-  Software Development
 -  Linux & Automation
 
 ---
