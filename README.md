@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm anfrann25 👋</h1>
 
 <p align="center">
-Computer Science student • System Administration • Cybersecurity & Machine Learning Enthusiast
+the unseen blade is the deadliest
 </p>
 
 ---
