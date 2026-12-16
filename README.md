@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm anfrann25 👋</h1>
 
-##  whoami
+##  $whoami
 
 -  Computer Science @ [dit](https://di.uoa.gr/en)
 -  Junior System Administrator @ [DTS](https://www.dts.de/en/)
@@ -8,7 +8,7 @@
 
 ---
 
-##  GitHub Stats
+##  $github
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=anfrann25&theme=dark" alt="GitHub Streak" />
 </p>
@@ -19,7 +19,7 @@
 
 ---
 
-##  today
+##  $today
 
 -  Cybersecurity & Privacy-Preserving AI
 -  DevOps 
@@ -27,7 +27,7 @@
 -  Linux & Automation
 
 ---
-<h2> Featured Projects</h2> 
+<h2> $projects</h2> 
 <ul> <li> <b>Approximate k-NN with Vamana Indexing (C++)</b><br/> High-performance search on large datasets, modular architecture, unit tests & CI with GitHub Actions. </li> <li> <b>Dynamic Password Encryption Pipeline (Python)</b><br/> Multi-algorithm encryption chain with SQLite storage and extensible design. </li> <li> <b>HackTheBasicsGR</b><br/> Entry level, Cybersec Guide made in GR (xd). </li> </ul>
 
 
