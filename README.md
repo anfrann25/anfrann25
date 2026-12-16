@@ -1,12 +1,6 @@
 <h1 align="center">Hi, I'm anfrann25 👋</h1>
 
-<p align="center">
-the unseen blade is the deadliest
-</p>
-
----
-
-##  About Me
+##  whoami
 
 -  Computer Science @ [dit](https://di.uoa.gr/en)
 -  Junior System Administrator @ [DTS](https://www.dts.de/en/)
@@ -25,7 +19,7 @@ the unseen blade is the deadliest
 
 ---
 
-##  Current Focus
+##  today
 
 -  Cybersecurity & Privacy-Preserving AI
 -  DevOps 
