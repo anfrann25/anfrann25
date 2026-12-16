@@ -1,7 +1,6 @@
-
+<h1 align="center">Hi, I'm anfrann25 👋</h1>
 
 ## whoami
-<h1 align="center">Hi, I'm anfrann25 👋</h1>
 
 -  Computer Science @ [dit](https://di.uoa.gr/en)
 -  Junior System Administrator @ [DTS](https://www.dts.de/en/)
